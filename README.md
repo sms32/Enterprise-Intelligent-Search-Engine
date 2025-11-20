@@ -2,8 +2,6 @@
 
 A modern, production-grade enterprise search engine leveraging state-of-the-art IR techniques—including TF-IDF, BM25, and Rank Fusion—implemented with Python (FastAPI) and a Next.js/TypeScript frontend. Supports intelligent ranking, rapid retrieval, dynamic filtering, and beautiful document viewing.
 
------------
-
 ## FEATURES
 - Fast full-text and metadata-aware search over enterprise documents
 - Four ranking algorithms: Simple, TF-IDF, BM25, and (hybrid) Rank Fusion
@@ -43,8 +41,8 @@ enterprise-search/
 
  1. Clone the repository
 ```bash
-git clone https://github.com/your-username/face-attendance-app.git
-cd face-attendance-app
+git https://github.com/sms32/Enterprise-Intelligent-Search-Engine.git
+cd Enterprise-Intelligent-Search-Engine
 ```
  2. (Optional) Create a virtual environment
 ```bash
@@ -56,19 +54,21 @@ source venv/bin/activate
 ```bash
 pip install -r requirements.txt
 ```
- 4. Run the Streamlit app
+ 4. Run the FastApi Server
 ```bash
-streamlit run app.py
+python -m uvicorn app.main:app --reload
 ```
-
+5. Frontend Setup
+```bash
+npm install
+npm run dev
+```
 ## NOTES
-
-- Uses Haarcascade XML for face detection (OpenCV)
-- Face data stored in .pkl format
-- Attendance saved per day in CSV files
-- Uses KNN classifier with 5 neighbors
-- Face hashing prevents duplicates when adding new entries
-- App UI is fully local and simple to use
+- Uses reciprocal rank fusion to combine multiple IR scoring models for robust default ranking
+- Supports document upload and automated metadata extraction (department, type, author, date)
+- All ranking and evaluation logic in pure Python (no Elastic/Solr dependencies)
+- Responsive UI, optimized for desktop and tablets
+- Evaluation dashboard with algorithm comparison and metrics
 
 ## LICENSE
 
