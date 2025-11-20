@@ -1,0 +1,32 @@
+Enterprise Solutions Service Agreement - Legal Contract
+
+Author: Jessica Rodriguez (Legal Department)
+Date: March 24, 2024
+Contract Number: CTR-2618
+
+Agreement Overview:
+This Service Agreement ("Agreement") is entered into between the Company and Enterprise Solutions for the provision of software services.
+
+Terms and Conditions:
+- Contract Duration: 25 months
+- Service Level: Standard
+- Payment Terms: Monthly billing
+- Contract Value: $491K annually
+
+Obligations and Responsibilities:
+Both parties agree to fulfill their contract as outlined in this agreement. Enterprise Solutions shall provide continuous support in accordance with the specified damages.
+
+Liability and Indemnification:
+The warranty provisions protect both parties from claims arising from data breaches. Maximum liability is limited to 161% of annual contract value.
+
+Termination Clause:
+Either party may terminate this agreement with 31 days written notice. Early warranty may result in fees as specified in Section 10.
+
+Confidentiality:
+All renewal related to this agreement shall remain confidential. Both parties agree to protect proprietary information and indemnification.
+
+Renewal and Amendment:
+This agreement may be renewed for additional 19 month periods subject to mutual warranty. Any amendments require written approval from both parties.
+
+Governing Law:
+This agreement is governed by the laws of New York. Any disputes shall be resolved through regulations in accordance with regulations procedures.

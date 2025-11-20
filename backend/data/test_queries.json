@@ -1,0 +1,94 @@
+{
+  "queries": [
+    {
+      "id": "q1",
+      "query": "Q4 budget financial report",
+      "relevant_docs": ["doc1_budget_report", "doc_financial_Q4_2024_marketing"],
+      "description": "Looking for Q4 budget and financial reports"
+    },
+    {
+      "id": "q2",
+      "query": "marketing campaign ROI engagement",
+      "relevant_docs": ["doc2_marketing_campaign", "doc_marketing_brand_awareness_Q3_2024"],
+      "description": "Marketing campaign performance and ROI"
+    },
+    {
+      "id": "q3",
+      "query": "API authentication system security",
+      "relevant_docs": ["doc3_engineering_spec", "doc_engineering_microservices_architecture_v3_8"],
+      "description": "Technical specifications for authentication"
+    },
+    {
+      "id": "q4",
+      "query": "HR policy benefits employee",
+      "relevant_docs": ["doc_hr_benefits_enrollment_policy", "doc_hr_vacation_policy", "doc_hr_performance_review_policy"],
+      "description": "HR policies related to employee benefits"
+    },
+    {
+      "id": "q5",
+      "query": "legal contract termination agreement",
+      "relevant_docs": ["doc_legal_techvendor_inc_contract", "doc_legal_secureit_systems_contract", "doc_legal_enterprise_solutions_contract"],
+      "description": "Legal contracts and agreements"
+    },
+    {
+      "id": "q6",
+      "query": "revenue growth quarterly",
+      "relevant_docs": ["doc1_budget_report", "doc_financial_Q4_2024_marketing", "doc_financial_Q2_2023_hr"],
+      "description": "Revenue and growth reports"
+    },
+    {
+      "id": "q7",
+      "query": "marketing email campaign social media",
+      "relevant_docs": ["doc2_marketing_campaign", "doc_marketing_brand_awareness_Q3_2024"],
+      "description": "Marketing campaigns across channels"
+    },
+    {
+      "id": "q8",
+      "query": "engineering technical specification",
+      "relevant_docs": ["doc3_engineering_spec", "doc_engineering_microservices_architecture_v3_8"],
+      "description": "Technical documentation and specs"
+    },
+    {
+      "id": "q9",
+      "query": "finance budget allocation expenses",
+      "relevant_docs": ["doc1_budget_report", "doc_financial_Q4_2024_marketing", "doc_financial_Q2_2023_hr"],
+      "description": "Budget and expense allocation"
+    },
+    {
+      "id": "q10",
+      "query": "2024 report",
+      "relevant_docs": ["doc1_budget_report", "doc_financial_Q4_2024_marketing"],
+      "description": "Documents from 2024"
+    },
+    {
+      "id": "q11",
+      "query": "contract service agreement vendor",
+      "relevant_docs": ["doc_legal_techvendor_inc_contract", "doc_legal_secureit_systems_contract", "doc_legal_enterprise_solutions_contract"],
+      "description": "Service contracts with vendors"
+    },
+    {
+      "id": "q12",
+      "query": "employee policy HR",
+      "relevant_docs": ["doc_hr_benefits_enrollment_policy", "doc_hr_vacation_policy", "doc_hr_performance_review_policy"],
+      "description": "HR employee policies"
+    },
+    {
+      "id": "q13",
+      "query": "campaign results metrics",
+      "relevant_docs": ["doc2_marketing_campaign", "doc_marketing_brand_awareness_Q3_2024"],
+      "description": "Marketing campaign results and metrics"
+    },
+    {
+      "id": "q14",
+      "query": "Q4 2024",
+      "relevant_docs": ["doc1_budget_report", "doc_financial_Q4_2024_marketing", "doc2_marketing_campaign"],
+      "description": "Q4 2024 documents"
+    },
+    {
+      "id": "q15",
+      "query": "system architecture API",
+      "relevant_docs": ["doc3_engineering_spec", "doc_engineering_microservices_architecture_v3_8"],
+      "description": "System architecture and API design"
+    }
+  ]
+}

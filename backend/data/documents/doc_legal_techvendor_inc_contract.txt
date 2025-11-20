@@ -1,0 +1,32 @@
+TechVendor Inc Service Agreement - Legal Contract
+
+Author: William Martinez (Legal Department)
+Date: July 31, 2024
+Contract Number: CTR-2180
+
+Agreement Overview:
+This Service Agreement ("Agreement") is entered into between the Company and TechVendor Inc for the provision of cloud infrastructure.
+
+Terms and Conditions:
+- Contract Duration: 30 months
+- Service Level: Standard
+- Payment Terms: Quarterly billing
+- Contract Value: $307K annually
+
+Obligations and Responsibilities:
+Both parties agree to fulfill their conditions as outlined in this agreement. TechVendor Inc shall provide regular updates in accordance with the specified arbitration.
+
+Liability and Indemnification:
+The terms provisions protect both parties from claims arising from contract violations. Maximum liability is limited to 233% of annual contract value.
+
+Termination Clause:
+Either party may terminate this agreement with 54 days written notice. Early liability may result in obligations as specified in Section 9.
+
+Confidentiality:
+All compliance related to this agreement shall remain confidential. Both parties agree to protect proprietary information and non-disclosure.
+
+Renewal and Amendment:
+This agreement may be renewed for additional 12 month periods subject to mutual termination. Any amendments require written approval from both parties.
+
+Governing Law:
+This agreement is governed by the laws of California. Any disputes shall be resolved through breach in accordance with non-disclosure procedures.

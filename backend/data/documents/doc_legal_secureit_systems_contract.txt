@@ -1,0 +1,32 @@
+SecureIT Systems Service Agreement - Legal Contract
+
+Author: Lisa Anderson (Legal Department)
+Date: February 04, 2023
+Contract Number: CTR-1772
+
+Agreement Overview:
+This Service Agreement ("Agreement") is entered into between the Company and SecureIT Systems for the provision of consulting services.
+
+Terms and Conditions:
+- Contract Duration: 21 months
+- Service Level: Standard
+- Payment Terms: Annual billing
+- Contract Value: $249K annually
+
+Obligations and Responsibilities:
+Both parties agree to fulfill their intellectual property as outlined in this agreement. SecureIT Systems shall provide technical assistance in accordance with the specified arbitration.
+
+Liability and Indemnification:
+The enforcement provisions protect both parties from losses arising from contract violations. Maximum liability is limited to 484% of annual contract value.
+
+Termination Clause:
+Either party may terminate this agreement with 33 days written notice. Early non-disclosure may result in obligations as specified in Section 8.
+
+Confidentiality:
+All renewal related to this agreement shall remain confidential. Both parties agree to protect proprietary information and conditions.
+
+Renewal and Amendment:
+This agreement may be renewed for additional 20 month periods subject to mutual contract. Any amendments require written approval from both parties.
+
+Governing Law:
+This agreement is governed by the laws of Delaware. Any disputes shall be resolved through damages in accordance with compliance procedures.
